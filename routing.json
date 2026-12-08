@@ -55,14 +55,15 @@
     "www.google.com"
   ],
   "DirectIp": [
-    "geoip:private",
-    "geoip:direct"
+	"geoip:whitelist",
+    "geoip:direct",
+	"geoip:private"
   ],
   "ProxySites": [
     "geosite:google-play",
     "geosite:github",
     "geosite:telegram",
-	  "geosite:youtube",
+	"geosite:youtube",
     "gameplus.cfd"
   ],
   "ProxyIp": [
